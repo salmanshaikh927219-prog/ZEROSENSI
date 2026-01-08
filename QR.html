@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ZEROSENSI Payment</title>
+
+<style>
+body{
+    margin:0;
+    background:#0b0b0b;
+    color:white;
+    font-family:Arial, sans-serif;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    height:100vh;
+    text-align:center;
+}
+img{
+    max-width:280px;
+    margin:20px 0;
+    border-radius:12px;
+    border:3px solid #00ff99;
+}
+.paybtn{
+    background:#00ff99;
+    color:black;
+    padding:15px 30px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:18px;
+}
+.back{
+    margin-top:20px;
+    color:#aaa;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Pay ₹50 via UPI</h2>
+<p>Scan QR ya direct pay karo 👇</p>
+
+<!-- OPTIONAL QR IMAGE -->
+<img src="images/payment-qr.png" alt="Payment QR">
+
+<!-- DIRECT UPI BUTTON -->
+<a class="paybtn"
+href="upi://pay?pa=salman@fampay&pn=Salman&cu=INR">
+PAY NOW USING UPI
+</a>
+
+<p style="margin-top:15px;">
+Payment ke baad screenshot WhatsApp / Telegram par bheje
+</p>
+
+<a class="back" href="index.html">⬅ Back to Website</a>
+
+</body>
+</html>
